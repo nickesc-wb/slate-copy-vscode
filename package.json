@@ -2,7 +2,7 @@
   "name": "copy-for-slate",
   "displayName": "Copy for Slate",
   "description": "Copy JS, CSS, or HTML wrapped in a Slate-ready HTML document.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "waybetter",
   "license": "UNLICENSED",
   "engines": {
@@ -25,21 +25,21 @@
       "editor/title": [
         {
           "command": "copyForSlate.copy",
-          "when": "resourceLangId =~ /^(javascript|css|html)$/",
+          "when": "resourceLangId =~ /^(javascript|css|html)$/ || resourceExtname =~ /^\\.(js|mjs|cjs|css|html|htm)$/i",
           "group": "navigation@100"
         }
       ],
       "editor/context": [
         {
           "command": "copyForSlate.copy",
-          "when": "resourceLangId =~ /^(javascript|css|html)$/",
+          "when": "resourceLangId =~ /^(javascript|css|html)$/ || resourceExtname =~ /^\\.(js|mjs|cjs|css|html|htm)$/i",
           "group": "9_cutcopypaste@100"
         }
       ],
       "commandPalette": [
         {
           "command": "copyForSlate.copy",
-          "when": "editorLangId =~ /^(javascript|css|html)$/"
+          "when": "editorLangId =~ /^(javascript|css|html)$/ || resourceExtname =~ /^\\.(js|mjs|cjs|css|html|htm)$/i"
         }
       ]
     }
